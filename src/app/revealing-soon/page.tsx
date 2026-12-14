@@ -21,8 +21,8 @@ function RevealPicture() {
   const { props: full } = getImageProps({ ...common, placeholder: "blur", preload: true, src: wide });
   return (
     <picture>
-      <source media="(max-width: 600px)" srcSet={narrow.srcSet} sizes={narrow.sizes} />
-      <source media="(max-width: 1100px)" srcSet={mid.srcSet} sizes={mid.sizes} />
+      <source media="(max-width: 600px)" srcSet={narrow.srcSet ?? narrow.src} sizes={narrow.sizes} />
+      <source media="(max-width: 1100px)" srcSet={mid.srcSet ?? mid.src} sizes={mid.sizes} />
       <img {...full} alt="" />
     </picture>
   );

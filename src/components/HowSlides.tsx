@@ -95,7 +95,7 @@ function HowPicture({ slide }: { slide: HowSlide }) {
     <picture>
       <source
         media="(max-width: 600px)"
-        srcSet={phone.srcSet}
+        srcSet={phone.srcSet ?? phone.src} // no srcSet while the image optimiser is off (next.config.ts): the file itself
         sizes={phone.sizes}
       />
       <img {...wide} alt={slide.alt} />
