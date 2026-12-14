@@ -169,6 +169,14 @@ export const looks: Look[] = [
     piece: "Black tulle tutu skirt, cat ears and bell lace choker",
     alt: "Model in black cat ears, a black lace bell choker, a black bandeau and a short black tulle tutu skirt, lying across a casino roulette table",
   },
+  {
+    slug: "five-alarm",
+    title: "Five-Alarm",
+    place: "The fire station, on the engine",
+    caption: "Three triangles of red foil and a lot of string, on the back of the engine at shift change. The alarm went off. Nobody moved.",
+    piece: "Red metallic foil micro triangle string bikini",
+    alt: "Model in a red metallic foil micro triangle string bikini, on the back of a red fire engine in a fire station",
+  },
 ];
 
 /** the look's photo path, once that photo is in the manifest */
