@@ -143,6 +143,15 @@ export const looks: Look[] = [
     piece: "White cut-out bandeau bikini with navy trim and tie-side thong",
     alt: "Model in a white cut-out bandeau bikini with navy piping and a tie-side bottom, riding an open chairlift above a snowy ski slope",
   },
+  {
+    slug: "booked",
+    title: "Booked",
+    place: "The police station, against the height chart",
+    caption:
+      "Five foot ten in heels, charged with indecent stripes. She’s entitled to one phone call, and every officer on duty has offered his number.",
+    piece: "Black-and-white striped halter bikini with lace-up hipster bottoms",
+    alt: "Model in a black-and-white striped halter triangle bikini with lace-up hipster bottoms, posing against a police station height chart",
+  },
 ];
 
 /** the look's photo path, once that photo is in the manifest */
