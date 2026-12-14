@@ -106,8 +106,8 @@ export const looks: Look[] = [
     title: "Hung Jury",
     place: "Courtroom 3, mid-trial",
     caption: "One shoulder, every colour, and a hemline in contempt of court. The jury has been out for hours. Not one of them wants to leave.",
-    piece: "Pastel rainbow-stripe one-shoulder knit mini dress",
-    alt: "Model in a pastel rainbow-striped one-shoulder knit bodycon mini dress, sitting on the judge's bench in a wood-panelled courtroom",
+    piece: "Pastel rainbow-stripe one-shoulder knit dress",
+    alt: "Model in a backless, low-cut pastel rainbow-striped one-shoulder knit dress with a thigh slit, sitting on the judge's bench in a wood-panelled courtroom",
   },
 ];
 
