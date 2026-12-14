@@ -161,6 +161,14 @@ export const looks: Look[] = [
     piece: "White CHEER crop top and black-and-white pleated micro skirt",
     alt: "Model in a white crop top printed CHEER and a black-and-white pleated micro skirt, with pom-poms on a stock exchange trading floor",
   },
+  {
+    slug: "bad-luck",
+    title: "Bad Luck",
+    place: "The casino, across the roulette table",
+    caption: "A black cat crossed the roulette table at midnight and the house hasn’t won a hand since. All on black, darling. Always.",
+    piece: "Black tulle tutu skirt, cat ears and bell lace choker",
+    alt: "Model in black cat ears, a black lace bell choker, a black bandeau and a short black tulle tutu skirt, lying across a casino roulette table",
+  },
 ];
 
 /** the look's photo path, once that photo is in the manifest */
