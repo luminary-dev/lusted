@@ -109,6 +109,14 @@ export const looks: Look[] = [
     piece: "Pastel rainbow-stripe one-shoulder knit dress",
     alt: "Model in a backless, low-cut pastel rainbow-striped one-shoulder knit dress with a thigh slit, sitting on the judge's bench in a wood-panelled courtroom",
   },
+  {
+    slug: "thin-ice",
+    title: "Thin Ice",
+    place: "The ice rink, on the Zamboni",
+    caption: "Ice blue, slit to the hip on both sides, and nothing at all between her and the cold. The rink has never melted this fast.",
+    piece: "Ice-blue metallic cowl-neck halter mini dress with side slits",
+    alt: "Model in an ice-blue metallic cowl-neck halter mini dress slit to the hip on both sides, sitting on an ice resurfacing machine at an ice rink",
+  },
 ];
 
 /** the look's photo path, once that photo is in the manifest */
