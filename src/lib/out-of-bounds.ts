@@ -75,6 +75,24 @@ export const looks: Look[] = [
     piece: "White printed one-shoulder bodysuit, arm sleeve and thigh-highs",
     alt: "Model in a white printed one-shoulder cut-out bodysuit, a long arm sleeve and matching thigh-high stockings, on a washing machine",
   },
+  {
+    slug: "spotted",
+    title: "Spotted",
+    place: "The car showroom floor",
+    caption:
+      "Polka dots, no back, and a hemline that ends before the warranty does. Every salesman on the floor has spotted her. Not one of them has closed a deal since.",
+    piece: "Wine-red polka-dot halter mini dress with an open back",
+    alt: "Model in a wine-red polka-dot halter mini dress with a keyhole front and an open back, leaning on a sports car in a showroom",
+  },
+  {
+    slug: "catch-of-the-day",
+    title: "Catch of the Day",
+    place: "The fish market at dawn",
+    caption:
+      "Floor-length, backless and split to the hip, at five in the morning on the fish market floor. The starfish are real. So is the bidding war.",
+    piece: "Black halter maxi dress with gold starfish ties, open back and slit",
+    alt: "Model in a black halter maxi dress with gold starfish ties at the bust, a bare back and a high slit, at a fish market auction at dawn",
+  },
 ];
 
 /** the look's photo path, once that photo is in the manifest */
