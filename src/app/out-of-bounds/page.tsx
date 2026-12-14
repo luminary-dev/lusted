@@ -8,7 +8,7 @@ import { whatsappLink } from "@/lib/site";
 
 const title = "Out of Bounds — Lusted Sri Lanka";
 const description =
-  "Lingerie, swim and after-dark pieces worn where they were never meant to be — a golf green, an airport carousel, a library after closing. Nine looks, nine wrong places.";
+  "Lingerie, swim and after-dark pieces worn where they were never meant to be — a golf green, an airport carousel, a library after closing. Ten looks, ten wrong places.";
 
 // A page that sets its own openGraph replaces the layout's whole, the brand card (src/app/opengraph-image.png)
 // included, so the card is named again here.
@@ -81,7 +81,7 @@ export default function OutOfBoundsPage() {
           Lingerie, in places it was <em>never meant to be.</em>
         </h1>
         <p className="lede">
-          Lingerie was made for bedrooms. We took it everywhere else. Nine pieces, nine places they were never supposed to be, and nine goddesses who
+          Lingerie was made for bedrooms. We took it everywhere else. Ten pieces, ten places they were never supposed to be, and ten goddesses who
           didn’t care who was watching.
         </p>
         <p className="oob-sign">Stare as long as you like. Everyone else already is.</p>

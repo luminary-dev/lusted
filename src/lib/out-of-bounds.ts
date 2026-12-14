@@ -93,6 +93,14 @@ export const looks: Look[] = [
     piece: "Black halter maxi dress with gold starfish ties, open back and slit",
     alt: "Model in a black halter maxi dress with gold starfish ties at the bust, a bare back and a high slit, at a fish market auction at dawn",
   },
+  {
+    slug: "full-tank",
+    title: "Full Tank",
+    place: "The petrol station, 2 a.m.",
+    caption: "Pump 4, two in the morning, and a pair of shorts with more holes than denim. Fill it all the way up. She’ll wait.",
+    piece: "Ultra-low ripped denim micro shorts with lace-up sides",
+    alt: "Model in ultra-low ripped grey denim micro shorts with lace-up sides and a tiny denim halter top, at a petrol pump at night",
+  },
 ];
 
 /** the look's photo path, once that photo is in the manifest */
