@@ -183,7 +183,7 @@ export const looks: Look[] = [
     place: "The bank vault, after hours",
     caption: "Seven straps between her and the alarm, and every one of them is crossed. The vault was open before the guard finished turning around.",
     piece: "Grey halter bodycon dress with a criss-cross strappy open back",
-    alt: "Model seen from behind in a grey halter bodycon dress with a criss-cross strapped open back, in a bank vault lined with safe deposit boxes",
+    alt: "Model in side profile in a semi-sheer grey halter bodycon dress with a criss-cross strapped open back and a side slit to the waist, in a bank vault",
   },
 ];
 
