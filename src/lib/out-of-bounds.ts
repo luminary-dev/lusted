@@ -126,6 +126,15 @@ export const looks: Look[] = [
     piece: "Red velvet Santa bra and tie-side panties with faux-fur trim and hat",
     alt: "Model in a red velvet triangle bra and tie-side panties trimmed with white faux fur and a Santa hat, on a forklift in a courier warehouse",
   },
+  {
+    slug: "bad-apple",
+    title: "Bad Apple",
+    place: "The supermarket produce aisle, closing time",
+    caption:
+      "One bite of the reddest apple in the store and the whole produce aisle forgot how to stack. Fairy tales never mentioned the skirt was this short.",
+    piece: "Royal-blue lace bustier, yellow satin micro skirt and bow stockings",
+    alt: "Model in a royal-blue lace bustier laced in red, a yellow satin micro skirt and stockings with red bows, biting an apple in a supermarket produce aisle",
+  },
 ];
 
 /** the look's photo path, once that photo is in the manifest */
