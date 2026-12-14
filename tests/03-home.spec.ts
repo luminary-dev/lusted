@@ -60,11 +60,9 @@ test("after dark: the filmstrip band runs two strips of twenty frames, none shar
   expect(strips.length).toBe(40);
   for (const f of strips) expect(top).not.toContain(f);
   const img = band.locator(".strip img").first();
-  // loaded, and the file picked from the srcset covers the frame at this screen's pixel density
+  // loaded, and the photo (served full size: the image optimiser is off) covers the frame at this screen's pixel density
   await expect
-    .poll(() =>
-      img.evaluate((i: HTMLImageElement) => i.complete && Number(new URL(i.currentSrc).searchParams.get("w")) >= i.getBoundingClientRect().width * devicePixelRatio),
-    )
+    .poll(() => img.evaluate((i: HTMLImageElement) => i.complete && i.naturalWidth >= i.getBoundingClientRect().width * devicePixelRatio))
     .toBe(true);
 });
 
