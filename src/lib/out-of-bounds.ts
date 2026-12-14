@@ -101,6 +101,14 @@ export const looks: Look[] = [
     piece: "Ultra-low ripped denim micro shorts with lace-up sides",
     alt: "Model in ultra-low ripped grey denim micro shorts with lace-up sides and a tiny denim halter top, at a petrol pump at night",
   },
+  {
+    slug: "hung-jury",
+    title: "Hung Jury",
+    place: "Courtroom 3, mid-trial",
+    caption: "One shoulder, every colour, and a hemline in contempt of court. The jury has been out for hours. Not one of them wants to leave.",
+    piece: "Pastel rainbow-stripe one-shoulder knit mini dress",
+    alt: "Model in a pastel rainbow-striped one-shoulder knit bodycon mini dress, sitting on the judge's bench in a wood-panelled courtroom",
+  },
 ];
 
 /** the look's photo path, once that photo is in the manifest */
