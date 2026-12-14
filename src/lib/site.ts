@@ -38,7 +38,8 @@ export const navLinks = [
   { href: "/#size-guide", label: "Size Guide" },
   { href: "/#ordering", label: "Ordering" },
   { href: "/help", label: "FAQ" },
-  // the phone menu only: the bar above 900 px has no room for a seventh link, and the footer carries it there
+  // the phone menu only: the bar above 900 px has no room for more than six links, and the footer carries these there
   { href: "/gift-vouchers", label: "Gift vouchers", menuOnly: true },
+  { href: "/out-of-bounds", label: "Out of Bounds", menuOnly: true },
   { href: "/#contact", label: "Contact" },
 ];

@@ -1,0 +1,255 @@
+/* ───────── out of bounds (/out-of-bounds): ten looks in ten wrong places ───────── */
+
+/* A night page in both themes, the after-dark band's wine-black ground, so the photos (and the safelight frames
+   standing in for them) glow. Its colours are set here, not from the theme's tokens. */
+.oob {
+  --oob-ink: #fff6f2;
+  --oob-soft: #e8d3cd;
+  --oob-muted: #c9aaa6;
+  --oob-rose: #f2a7b5;
+  --oob-hair: rgba(255, 240, 235, 0.16);
+  position: relative;
+  isolation: isolate;
+  padding-top: clamp(112px, 11vw, 148px);
+  padding-bottom: var(--section);
+  color: var(--oob-ink);
+  background:
+    radial-gradient(ellipse 80% 40% at 50% 0%, rgba(122, 27, 51, 0.6), transparent 70%),
+    radial-gradient(ellipse 60% 30% at 0% 55%, rgba(179, 84, 106, 0.18), transparent 70%),
+    radial-gradient(ellipse 60% 30% at 100% 85%, rgba(179, 84, 106, 0.16), transparent 70%), #1c0a0d;
+}
+
+.oob .crumbs {
+  color: var(--oob-muted);
+}
+
+.oob .crumbs a:hover {
+  color: var(--oob-ink);
+}
+
+.oob .eyebrow {
+  color: #f6cfc6;
+}
+
+.oob .h1,
+.oob .h2 {
+  color: var(--oob-ink);
+}
+
+.oob .h1 em,
+.oob .h2 em {
+  color: var(--oob-rose);
+}
+
+.oob .lede {
+  color: var(--oob-soft);
+}
+
+.oob-head {
+  max-width: 880px;
+  text-align: center;
+}
+
+.oob-head .crumbs {
+  justify-content: center;
+}
+
+.oob-head .h1 {
+  margin-top: 18px;
+}
+
+.oob-head .lede {
+  margin: 22px auto 0;
+}
+
+.oob-sign {
+  margin-top: 18px;
+  font-family: var(--script);
+  font-size: clamp(30px, 3vw, 40px);
+  line-height: 1.2;
+  color: var(--oob-rose);
+}
+
+/* the looks: photo and words side by side, the photo swapping sides down the page */
+.oob-looks {
+  display: grid;
+  gap: clamp(72px, 10vw, 144px);
+  margin-top: clamp(64px, 8vw, 120px);
+  padding-block: 0; /* the container keeps its side gutters */
+  list-style: none;
+}
+
+.oob-look {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  align-items: center;
+  gap: clamp(32px, 6vw, 96px);
+  scroll-margin-top: 96px;
+}
+
+.oob-look:nth-child(even) .oob-frame {
+  order: 2;
+}
+
+.oob-frame {
+  position: relative;
+  aspect-ratio: 9 / 16;
+  justify-self: center;
+  /* the whole 9:16 photo fits under the bar on a laptop screen */
+  width: min(100%, calc((100svh - 140px) * 9 / 16));
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: #2a1216;
+  box-shadow: 0 40px 80px -40px rgba(0, 0, 0, 0.7);
+}
+
+.oob-frame img {
+  object-fit: cover;
+}
+
+/* the stand-in while a look is being shot: a print still coming up in the tray, under the red safelight */
+.oob-developing {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 28px;
+  text-align: center;
+  background: radial-gradient(ellipse 70% 50% at 50% 45%, rgba(214, 48, 64, 0.38), transparent 75%), linear-gradient(180deg, #3a0f16, #140507);
+  box-shadow:
+    inset 0 0 0 10px rgba(255, 240, 235, 0.06),
+    inset 0 0 0 11px rgba(255, 240, 235, 0.12),
+    0 40px 80px -40px rgba(0, 0, 0, 0.7);
+}
+
+.oob-developing-place {
+  font-family: var(--headline);
+  font-size: clamp(30px, 3.2vw, 44px);
+  line-height: 1.15;
+  color: rgba(255, 214, 205, 0.85);
+  text-wrap: balance;
+  animation: oob-develop 6s var(--ease) infinite alternate;
+}
+
+.oob-developing-note {
+  font-size: 11.5px;
+  font-weight: 500;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: rgba(255, 214, 205, 0.6);
+}
+
+@keyframes oob-develop {
+  from {
+    opacity: 0.35;
+    filter: blur(3px);
+  }
+  to {
+    opacity: 1;
+    filter: blur(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .oob-developing-place {
+    animation: none;
+  }
+}
+
+.oob-copy {
+  max-width: 520px;
+}
+
+.oob-no {
+  font-family: var(--display);
+  font-size: clamp(56px, 7vw, 96px);
+  font-weight: 300;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(242, 167, 181, 0.55);
+}
+
+.oob-place {
+  margin-top: 18px;
+  font-size: 11.5px;
+  font-weight: 500;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: #f6cfc6;
+}
+
+.oob-title {
+  margin-top: 10px;
+}
+
+.oob-caption {
+  margin-top: 18px;
+  font-size: clamp(17px, 1.5vw, 21px);
+  line-height: 1.6;
+  color: var(--oob-ink);
+  text-wrap: pretty;
+}
+
+.oob-piece {
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid var(--oob-hair);
+  font-size: 15px;
+  color: var(--oob-soft);
+}
+
+.oob-piece span {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 11.5px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--oob-muted);
+}
+
+.oob-copy .btn {
+  margin-top: 26px;
+}
+
+.oob-end {
+  max-width: 720px;
+  margin-top: clamp(96px, 12vw, 168px);
+  text-align: center;
+}
+
+.oob-end .lede {
+  margin: 18px auto 0;
+}
+
+.oob-end .btn {
+  margin-top: 28px;
+}
+
+@media (max-width: 900px) {
+  .oob-look {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+
+  .oob-look:nth-child(even) .oob-frame {
+    order: 0;
+  }
+
+  .oob-frame {
+    max-width: 460px;
+  }
+
+  .oob-copy {
+    max-width: 560px;
+    margin-inline: auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .oob-copy .btn,
+  .oob-end .btn {
+    width: 100%;
+  }
+}

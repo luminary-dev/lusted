@@ -21,3 +21,4 @@
 @import "./styles/19-dialog-toast.css"; /* the product page's size guide dialog and the bag toast */
 @import "./styles/20-gift-vouchers.css"; /* the gift vouchers page: the card preview and its form */
 @import "./styles/21-chat.css"; /* "Ask us", the chat panel over every page */
+@import "./styles/22-out-of-bounds.css"; /* Out of Bounds: ten looks in ten wrong places */
