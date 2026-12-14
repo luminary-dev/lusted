@@ -6,9 +6,35 @@ import { img } from "@/lib/cdn";
 import { lookMessage, lookPhoto, looks, pieceInline, type Look } from "@/lib/out-of-bounds";
 import { whatsappLink } from "@/lib/site";
 
+// How many looks there are, as a word ("twelve"), so the copy follows the list as looks are added.
+const NUMBER_WORDS = [
+  "zero",
+  "one",
+  "two",
+  "three",
+  "four",
+  "five",
+  "six",
+  "seven",
+  "eight",
+  "nine",
+  "ten",
+  "eleven",
+  "twelve",
+  "thirteen",
+  "fourteen",
+  "fifteen",
+  "sixteen",
+  "seventeen",
+  "eighteen",
+  "nineteen",
+  "twenty",
+];
+const count = NUMBER_WORDS[looks.length] ?? String(looks.length);
+const Count = count.charAt(0).toUpperCase() + count.slice(1);
+
 const title = "Out of Bounds — Lusted Sri Lanka";
-const description =
-  "Lingerie, swim and after-dark pieces worn where they were never meant to be — a golf green, an airport carousel, a library after closing. Twelve looks, twelve wrong places.";
+const description = `Lingerie, swim and after-dark pieces worn where they were never meant to be — a golf green, an airport carousel, a library after closing. ${Count} looks, ${count} wrong places.`;
 
 // A page that sets its own openGraph replaces the layout's whole, the brand card (src/app/opengraph-image.png)
 // included, so the card is named again here.
@@ -81,7 +107,7 @@ export default function OutOfBoundsPage() {
           Lingerie, in places it was <em>never meant to be.</em>
         </h1>
         <p className="lede">
-          Lingerie was made for bedrooms. We took it everywhere else. Twelve pieces, twelve places they were never supposed to be, and twelve
+          Lingerie was made for bedrooms. We took it everywhere else. {Count} pieces, {count} places they were never supposed to be, and {count}{" "}
           goddesses who didn’t care who was watching.
         </p>
         <p className="oob-sign">Stare as long as you like. Everyone else already is.</p>
