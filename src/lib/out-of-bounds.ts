@@ -117,6 +117,15 @@ export const looks: Look[] = [
     piece: "Ice-blue metallic cowl-neck halter mini dress with side slits",
     alt: "Model in an ice-blue metallic cowl-neck halter mini dress slit to the hip on both sides, sitting on an ice resurfacing machine at an ice rink",
   },
+  {
+    slug: "special-delivery",
+    title: "Special Delivery",
+    place: "The courier depot, Christmas Eve",
+    caption:
+      "Christmas Eve, the night shift, ten thousand parcels to go. Only one of them came gift-wrapped in red velvet, and nobody is getting any work done.",
+    piece: "Red velvet Santa bra and tie-side panties with faux-fur trim and hat",
+    alt: "Model in a red velvet triangle bra and tie-side panties trimmed with white faux fur and a Santa hat, on a forklift in a courier warehouse",
+  },
 ];
 
 /** the look's photo path, once that photo is in the manifest */
