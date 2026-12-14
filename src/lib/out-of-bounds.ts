@@ -135,6 +135,14 @@ export const looks: Look[] = [
     piece: "Royal-blue lace bustier, yellow satin micro skirt and bow stockings",
     alt: "Model in a royal-blue lace bustier laced in red, a yellow satin micro skirt and stockings with red bows, biting an apple in a supermarket produce aisle",
   },
+  {
+    slug: "off-piste",
+    title: "Off Piste",
+    place: "The ski lift, minus twelve degrees",
+    caption: "Minus twelve, a black run below, and a bikini with more window than top. Every skier on the mountain missed the jump.",
+    piece: "White cut-out bandeau bikini with navy trim and tie-side thong",
+    alt: "Model in a white cut-out bandeau bikini with navy piping and a tie-side bottom, riding an open chairlift above a snowy ski slope",
+  },
 ];
 
 /** the look's photo path, once that photo is in the manifest */
