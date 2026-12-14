@@ -1,4 +1,5 @@
 import { test, expect, go, revealAll, expectNoHorizontalScroll, overflowReport, ALL_DEVICES, BOUNDARIES, MINIMUM_SET, CATALOG, navToggle } from "./fixtures";
+import manifest from "../src/lib/image-manifest.json";
 
 // GitHub's GPU-less runners paint the ultrawide, 4K and 5K screens (5-8 million pixels) on the CPU too slowly to
 // finish; those run locally, and CI covers everything up to 2560×1440
@@ -213,13 +214,15 @@ test.describe("sizes, modes and postures", () => {
       await page.goto("/");
       const img = page.locator(".hero-slide").first().locator("img");
       await expect.poll(() => img.evaluate((i: HTMLImageElement) => i.complete && i.naturalWidth > 0)).toBe(true);
-      const served = await img.evaluate((i: HTMLImageElement) => new URL(i.currentSrc, location.href).searchParams.get("w"));
-      const rendered = await img.evaluate((i) => i.getBoundingClientRect().width);
-      // phones get the 9:16 cut of the photo (hero/main-phone), shown at 100vw, so the chosen candidate must cover the
-      // screen width × DPR (next/image picks the first size ≥ that), capped at the largest size
+      // the image optimiser is off (next.config.ts), so the photo is the file itself: it must be the full-size source
+      // from /img, never a smaller copy — the sharpest the site has for any screen
+      const { path, served } = await img.evaluate((i: HTMLImageElement) => ({ path: new URL(i.currentSrc, location.href).pathname, served: i.naturalWidth }));
+      const source = (manifest.images as Record<string, { w: number }>)[path.replace(/^\/img\/v\d+\//, "")];
+      expect(source, `${path} is a photo from the manifest`).toBeTruthy();
+      // phones get the 9:16 cut of the photo (hero/main-phone), not the wide one
       const portrait = await img.evaluate((i: HTMLImageElement) => i.naturalHeight > i.naturalWidth);
       expect(portrait, "the phone is served the portrait cut, not the wide photo").toBe(true);
-      expect(Number(served), `served width for ${rendered}px × ${dpr}`).toBeGreaterThanOrEqual(Math.min(3840, Math.floor(390 * dpr) - 1));
+      expect(served, `served width of ${path} at DPR ${dpr}`).toBe(source.w);
       await ctx.close();
     });
   }
