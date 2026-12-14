@@ -75,7 +75,7 @@ function LookFrame({ look, index }: { look: Look; index: number }) {
           placeholder="blur"
           preload={index === 0}
           loading={index === 0 ? undefined : "lazy"}
-          sizes="(min-width: 901px) 40vw, 92vw"
+          sizes="(min-width: 1320px) 1240px, 94vw"
         />
       </div>
     );
@@ -91,8 +91,8 @@ function LookFrame({ look, index }: { look: Look; index: number }) {
   );
 }
 
-// The page: the opener, then the looks — the photo on one side, the place, the title, the caption and the piece on
-// the other, alternating down the page — and a last word asking for somewhere worse.
+// The page: the opener, then the looks — each a wide 16:9 photo with the place, the title, the caption and the piece
+// under it — and a last word asking for somewhere worse.
 export default function OutOfBoundsPage() {
   return (
     <main className="oob">
@@ -118,25 +118,29 @@ export default function OutOfBoundsPage() {
           <li key={look.slug} id={look.slug} className="oob-look">
             <LookFrame look={look} index={i} />
             <div className="oob-copy">
-              <p className="oob-no" aria-hidden="true">
-                {String(i + 1).padStart(2, "0")}
-              </p>
-              <p className="oob-place">{look.place}</p>
-              <h2 className="h2 oob-title">{look.title}</h2>
-              <p className="oob-caption">{look.caption}</p>
-              <p className="oob-piece">
-                <span>She’s wearing</span> {look.piece}
-              </p>
-              <a
-                className="btn btn-light"
-                data-wa-source="out-of-bounds"
-                href={whatsappLink(lookMessage(look))}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label={`Ask for the ${pieceInline(look)} on WhatsApp`}
-              >
-                <WhatsApp /> I want it <ArrowRight className="arrow" />
-              </a>
+              <div className="oob-copy-head">
+                <p className="oob-no" aria-hidden="true">
+                  {String(i + 1).padStart(2, "0")}
+                </p>
+                <p className="oob-place">{look.place}</p>
+                <h2 className="h2 oob-title">{look.title}</h2>
+              </div>
+              <div className="oob-copy-body">
+                <p className="oob-caption">{look.caption}</p>
+                <p className="oob-piece">
+                  <span>She’s wearing</span> {look.piece}
+                </p>
+                <a
+                  className="btn btn-light"
+                  data-wa-source="out-of-bounds"
+                  href={whatsappLink(lookMessage(look))}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`Ask for the ${pieceInline(look)} on WhatsApp`}
+                >
+                  <WhatsApp /> I want it <ArrowRight className="arrow" />
+                </a>
+              </div>
             </div>
           </li>
         ))}

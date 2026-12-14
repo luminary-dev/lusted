@@ -835,6 +835,71 @@
       "h": 2304,
       "blur": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAACwAQCdASoIAAQAAoBCJQBOgCHfTDWAAP7BwNc/LvTtFcM/b3cdy9Hqt58tVnbimkasnEAA"
     },
+    "images/out-of-bounds/bad-apple.webp": {
+      "w": 4096,
+      "h": 2304,
+      "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADQAQCdASoIAAQAAoBCJZgCdAD0h/tsAAD+6ihDP0wn9sewqxsFu2hDENxrYWncLN88ND37yqV+7+tgAAA="
+    },
+    "images/out-of-bounds/bad-luck.webp": {
+      "w": 4096,
+      "h": 2304,
+      "blur": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAACwAQCdASoIAAQAAoBCJYwCdAD0gbboAP7198Y7nZO3i9t00iYpX3wOiXA9AAAA"
+    },
+    "images/out-of-bounds/booked.webp": {
+      "w": 4096,
+      "h": 2304,
+      "blur": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADwAQCdASoIAAQAAoBCJZQCdH8AFcmxWAAAyubTp/aS2ypeoKYkrhmJdAgIWilnEHdBq3zgAAA="
+    },
+    "images/out-of-bounds/bull-market.webp": {
+      "w": 4096,
+      "h": 2304,
+      "blur": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAACwAQCdASoIAAQAAoBCJZwCdAD0gbSgAP7zZKBnDNPQ+5pVBagcfUpYxKeQAhHAcMFC4gQA"
+    },
+    "images/out-of-bounds/catch-of-the-day.webp": {
+      "w": 4096,
+      "h": 2304,
+      "blur": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAACQAQCdASoIAAQAAoBCJZQAAudR6dAA/XCPywE5Gr33t/4Vk/hxDDsbb0K2E38yTeAAAA=="
+    },
+    "images/out-of-bounds/five-alarm.webp": {
+      "w": 4096,
+      "h": 2304,
+      "blur": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAACwAQCdASoIAAQAAoBCJQBOgB6QNpQAAP71hAwt02r58v8YVzg92oO1S+UxU5bDFLKNuEAcAAA="
+    },
+    "images/out-of-bounds/full-tank.webp": {
+      "w": 4096,
+      "h": 2304,
+      "blur": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAACwAQCdASoIAAQAAoBCJZQC7AD0h/pcAP7zXQo3ViIxNTwel1H1QyT49rpyfuUrfQAAAA=="
+    },
+    "images/out-of-bounds/inside-job.webp": {
+      "w": 4096,
+      "h": 2304,
+      "blur": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAACwAQCdASoIAAQAAoBCJYwCdAD0gbSgAP7zUgSwXYOj9+UWjf/tHbsn7Tm4OZ7UwAA="
+    },
+    "images/out-of-bounds/off-piste.webp": {
+      "w": 4096,
+      "h": 2304,
+      "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADQAQCdASoIAAQAAoBCJZQCdAEWUM3FQAD4Y6TOaflgMF83sk33X1c7Af7azUsCCWhS2iDwqS4CeW8AAAA="
+    },
+    "images/out-of-bounds/screw-it.webp": {
+      "w": 4096,
+      "h": 2304,
+      "blur": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAADQAQCdASoIAAQAAoBCJZwCdAEegjsZQAD+0jhGVJ5L/4mzT4aYkxDXBHUrWJAA"
+    },
+    "images/out-of-bounds/special-delivery.webp": {
+      "w": 4096,
+      "h": 2304,
+      "blur": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADQAQCdASoIAAQAAoBCJYwCdAEfbhD3AAD+72cdgzZiX2DfHZfdGeTgX6KkXtrK2bx1QYAA"
+    },
+    "images/out-of-bounds/spotted.webp": {
+      "w": 4096,
+      "h": 2304,
+      "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADQAQCdASoIAAQAAoBCJbACdAD0gwUMAAD+ijSRqsVhtJ02lINruGM1hFhx9GRew+CVmZnRsl/7zx731pDZGsuh/wLofPaMAAA="
+    },
+    "images/out-of-bounds/thin-ice.webp": {
+      "w": 4096,
+      "h": 2304,
+      "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADwAQCdASoIAAQAAoBCJQBOiP/wNwpBMAAA/r6PlG9UHgkoc4DVl76rHAuoATpkav7q7dM6UFGjD/UgAAA="
+    },
     "images/reveal/three-phone.webp": {
       "w": 1440,
       "h": 2560,
