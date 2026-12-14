@@ -152,6 +152,15 @@ export const looks: Look[] = [
     piece: "Black-and-white striped halter bikini with lace-up hipster bottoms",
     alt: "Model in a black-and-white striped halter triangle bikini with lace-up hipster bottoms, posing against a police station height chart",
   },
+  {
+    slug: "bull-market",
+    title: "Bull Market",
+    place: "The stock exchange trading floor",
+    caption:
+      "The opening bell rang, the pom-poms went up, and so did everything else on the floor. Strongest rally of the year, and not one trader was watching the screens.",
+    piece: "White CHEER crop top and black-and-white pleated micro skirt",
+    alt: "Model in a white crop top printed CHEER and a black-and-white pleated micro skirt, with pom-poms on a stock exchange trading floor",
+  },
 ];
 
 /** the look's photo path, once that photo is in the manifest */
