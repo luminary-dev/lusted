@@ -159,7 +159,7 @@ test.describe("routes", () => {
     }
   });
 
-  test("photos answer only at the current version, and next/image optimises nothing else", async ({ request }) => {
+  test("photos answer only at the current version", async ({ request }) => {
     // any other version would be a fresh, uncached address for the same photo (src/lib/cdn.ts, src/app/img)
     const photo = "images/footer.webp";
     const current = `/img/v${IMAGE_VERSION}/${photo}`;
@@ -168,9 +168,6 @@ test.describe("routes", () => {
       const res = await request.get(`/img/v${v}/${photo}`);
       expect(res.status(), `v${v}`).toBe(404);
     }
-    const optimise = (url: string) => request.get(`/_next/image?url=${encodeURIComponent(url)}&w=640&q=75`);
-    expect((await optimise(current)).status(), current).toBe(200);
-    for (const url of [`/img/v987/${photo}`, `/img/${photo}`, `${current}?bust=1`]) expect((await optimise(url)).status(), url).toBe(400);
   });
 });
 

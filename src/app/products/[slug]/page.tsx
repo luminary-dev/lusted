@@ -22,10 +22,9 @@ export async function generateMetadata({
   const p = getProduct((await params).slug);
   if (!p) return {};
   const title = `${p.name} — Lusted Sri Lanka`;
-  // a shared link previews the piece itself: its front photo through the image optimiser (a ~60 KB file, well inside
-  // what WhatsApp and the other apps will fetch for a preview), at its own 9:16 shape
-  const w = 828;
-  const image = { url: `/_next/image?url=${encodeURIComponent(p.image.src)}&w=${w}&q=75`, width: w, height: Math.round((w * p.image.height) / p.image.width), alt: p.name };
+  // a shared link previews the piece itself: its front photo at its own 9:16 shape, straight from /img (the image
+  // optimiser is off, next.config.ts)
+  const image = { url: p.image.src, width: p.image.width, height: p.image.height, alt: p.name };
   return {
     title,
     description: p.description,

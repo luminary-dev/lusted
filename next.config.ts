@@ -60,6 +60,11 @@ const nextConfig: NextConfig = {
   // lets a phone on the laptop's iPhone hotspot (172.20.10.x) load the dev server's scripts and live reload
   allowedDevOrigins: ["172.20.10.3", "172.20.10.*"],
   images: {
+    // Vercel's image optimiser is off: the team's optimisation allowance ran out and /_next/image answered 402, which
+    // blanked every photo. next/image now points straight at /img/v<IMAGE_VERSION>/… (already WebP, cached a year at
+    // the edge), so phones get the full-size file instead of a resized one. To turn it back on, delete this line and
+    // restore the optimiser test in tests/01-smoke-and-api.spec.ts and the og:image in src/app/products/[slug]/page.tsx.
+    unoptimized: true,
     remotePatterns: imageCdn ? [{ protocol: imageCdn.protocol.replace(":", "") as "http" | "https", hostname: imageCdn.hostname, port: imageCdn.port }] : [],
     // The only local images next/image will optimise: the photos at their current version (src/lib/cdn.ts), with no
     // query string. Any other address would be a new, uncached source and a billed transformation per request. Next
