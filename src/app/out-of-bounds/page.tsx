@@ -81,7 +81,7 @@ export default function OutOfBoundsPage() {
           Lingerie, in places it was <em>never meant to be.</em>
         </h1>
         <p className="lede">
-          Lingerie was made for bedrooms. We took it everywhere else. Eleven pieces, eleven places they were never supposed to be, and eleven
+          Lingerie was made for bedrooms. We took it everywhere else. Twelve pieces, twelve places they were never supposed to be, and twelve
           goddesses who didn’t care who was watching.
         </p>
         <p className="oob-sign">Stare as long as you like. Everyone else already is.</p>
