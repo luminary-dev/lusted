@@ -20,6 +20,7 @@ const columns = [
       { label: collectionName("after-dark"), href: "/products?cat=after-dark" },
       { label: "Sale", href: "/products?sale=1" },
       { label: "Gift vouchers", href: "/gift-vouchers" },
+      { label: "Out of Bounds", href: "/out-of-bounds" },
     ],
   },
   {

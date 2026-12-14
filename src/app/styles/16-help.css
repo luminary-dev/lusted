@@ -650,14 +650,14 @@ body:has(main.help) .nav.is-scrolled:not(.is-open) .nav-bar {
   backdrop-filter: none;
 }
 
-/* The 404 and the help page sit over a photo like the home hero, so until the bar scrolls (or the menu opens) it goes transparent there
+/* The 404, the help page and Out of Bounds sit over a dark opener like the home hero, so until the bar scrolls (or the menu opens) it goes transparent there
    too — the champagne mark, light links, the cream WhatsApp button — exactly as over the hero. Done in CSS off the
    page's own marker so the first paint is already right (Nav.tsx can't know the page at render time). */
-body:has(main.lost, main.help) .nav.is-solid:not(.is-scrolled):not(.is-open) {
+body:has(main.lost, main.help, main.oob) .nav.is-solid:not(.is-scrolled):not(.is-open) {
   padding-top: 24px;
 }
 
-body:has(main.lost, main.help) .nav.is-solid:not(.is-scrolled):not(.is-open) .nav-bar {
+body:has(main.lost, main.help, main.oob) .nav.is-solid:not(.is-scrolled):not(.is-open) .nav-bar {
   background: transparent;
   backdrop-filter: none;
   border-color: transparent;
@@ -665,16 +665,16 @@ body:has(main.lost, main.help) .nav.is-solid:not(.is-scrolled):not(.is-open) .na
   color: #fff6f2;
 }
 
-:root:not([data-theme="dark"]) body:has(main.lost, main.help) .nav.is-solid:not(.is-scrolled):not(.is-open) .logo-wine {
+:root:not([data-theme="dark"]) body:has(main.lost, main.help, main.oob) .nav.is-solid:not(.is-scrolled):not(.is-open) .logo-wine {
   opacity: 0;
 }
 
-:root:not([data-theme="dark"]) body:has(main.lost, main.help) .nav.is-solid:not(.is-scrolled):not(.is-open) .logo-champagne {
+:root:not([data-theme="dark"]) body:has(main.lost, main.help, main.oob) .nav.is-solid:not(.is-scrolled):not(.is-open) .logo-champagne {
   opacity: 1;
 }
 
-body:has(main.lost, main.help) .nav.is-solid:not(.is-scrolled):not(.is-open) .bag-count,
-body:has(main.lost, main.help) .nav.is-solid:not(.is-scrolled):not(.is-open) .nav-whatsapp {
+body:has(main.lost, main.help, main.oob) .nav.is-solid:not(.is-scrolled):not(.is-open) .bag-count,
+body:has(main.lost, main.help, main.oob) .nav.is-solid:not(.is-scrolled):not(.is-open) .nav-whatsapp {
   background: #fff6f2;
   color: #7a1b33;
 }
