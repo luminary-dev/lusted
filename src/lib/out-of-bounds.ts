@@ -177,6 +177,14 @@ export const looks: Look[] = [
     piece: "Red metallic foil micro triangle string bikini",
     alt: "Model in a red metallic foil micro triangle string bikini, on the back of a red fire engine in a fire station",
   },
+  {
+    slug: "inside-job",
+    title: "Inside Job",
+    place: "The bank vault, after hours",
+    caption: "Seven straps between her and the alarm, and every one of them is crossed. The vault was open before the guard finished turning around.",
+    piece: "Grey halter bodycon dress with a criss-cross strappy open back",
+    alt: "Model seen from behind in a grey halter bodycon dress with a criss-cross strapped open back, in a bank vault lined with safe deposit boxes",
+  },
 ];
 
 /** the look's photo path, once that photo is in the manifest */
